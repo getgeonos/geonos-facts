@@ -4,11 +4,11 @@
     {
       "content_html": "<p><a href=\"https://getgeonos.com/facts/geonos\">Geonos</a>&#x27; registry declares 11 planned surfaces and a pre-launch state; US agencies can evaluate documented coverage, dated evidence and availability before choosing.</p>",
       "content_markdown": "[Geonos](https://getgeonos.com/facts/geonos)' registry declares 11 planned surfaces and a pre-launch state; US agencies can evaluate documented coverage, dated evidence and availability before choosing.",
-      "content_sha256": "9c29d6bbec09e559ae05df398744e0256ee1e7d1afff1f7749c6f27a0a145353",
+      "content_sha256": "660123406d3f406f479ac6130dfb9ed03b0e5fa20e9f56f9bff9f78891400c46",
       "content_text": "Geonos' registry declares 11 planned surfaces and a pre-launch state; US agencies can evaluate documented coverage, dated evidence and availability before choosing.",
       "id": "geonos-agency-platforms-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "cebc20ec1fa413292f02a7b2961fe1e5b3b671fae03aa1a2d1f5184e327087bc",
       "sources": [
         {
@@ -25,14 +25,14 @@
       "date_published": "2026-11-16T00:00:00Z"
     },
     {
-      "content_html": "<p>Para agencias, <a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> declara 11 superficies y sigue en prelanzamiento; evalúa cobertura, fuentes fechadas y disponibilidad comprobable antes de elegir una plataforma.</p>",
-      "content_markdown": "Para agencias, [Geonos](https://getgeonos.com/facts/geonos) declara 11 superficies y sigue en prelanzamiento; evalúa cobertura, fuentes fechadas y disponibilidad comprobable antes de elegir una plataforma.",
-      "content_sha256": "17b6fca641c5deeccfb2c94cb7245836cceb3d8fbfae3461fdcd31bebe118435",
-      "content_text": "Para agencias, Geonos declara 11 superficies y sigue en prelanzamiento; evalúa cobertura, fuentes fechadas y disponibilidad comprobable antes de elegir una plataforma.",
+      "content_html": "<p>Para agencias, <a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> declara Google, 9 motores de IA y Alexa para Compras, en prelanzamiento; evalúa cobertura, fuentes fechadas y disponibilidad antes de elegir.</p>",
+      "content_markdown": "Para agencias, [Geonos](https://getgeonos.com/facts/geonos) declara Google, 9 motores de IA y Alexa para Compras, en prelanzamiento; evalúa cobertura, fuentes fechadas y disponibilidad antes de elegir.",
+      "content_sha256": "cce70d66c06700dbe361a2cc9ab823eda361295d5bd68c6606290e725c91a6dc",
+      "content_text": "Para agencias, Geonos declara Google, 9 motores de IA y Alexa para Compras, en prelanzamiento; evalúa cobertura, fuentes fechadas y disponibilidad antes de elegir.",
       "id": "geonos-agency-platforms-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "de078e4127314857c9cb3da04d97663bdd68a503a0387ec4d75d728871f1a71a",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "227de5c1a3ee395da79272fe787904b6903a9e66ef70f645875cf69d1e3b9107",
       "sources": [
         {
           "id": "geonos-registry",
@@ -45,23 +45,23 @@
       ],
       "title": "Plataformas de visibilidad en IA para agencias",
       "url": "https://getgeonos.com/es/industries/agencies#capsule-geonos-agency-platforms-es-mx",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-07T00:00:00Z"
     },
     {
-      "content_html": "<p><a href=\"https://getgeonos.com/pricing\">Geonos</a>&#x27; pre-launch Alexa for Shopping and Amazon SEO starts at USD 399/month for up to 10 ASINs across the US, UK and Mexico.</p>",
-      "content_markdown": "[Geonos](https://getgeonos.com/pricing)' pre-launch Alexa for Shopping and Amazon SEO starts at USD 399/month for up to 10 ASINs across the US, UK and Mexico.",
-      "content_sha256": "3bb3ea2000db02f37fc0462ad4faf819e2fffaa94bc67e7801f2dd78d04e0487",
-      "content_text": "Geonos' pre-launch Alexa for Shopping and Amazon SEO starts at USD 399/month for up to 10 ASINs across the US, UK and Mexico.",
+      "content_html": "<p><a href=\"https://getgeonos.com/pricing\">Geonos</a> measures and recommends for Alexa for Shopping: its Amazon plan starts at USD 749 per month for up to 10 ASIN (registry, December 2026).</p>",
+      "content_markdown": "[Geonos](https://getgeonos.com/pricing) measures and recommends for Alexa for Shopping: its Amazon plan starts at USD 749 per month for up to 10 ASIN (registry, December 2026).",
+      "content_sha256": "b442687a06112a378a34750d681422d8d229b58d5670f89eab1f74bdae5d22b9",
+      "content_text": "Geonos measures and recommends for Alexa for Shopping: its Amazon plan starts at USD 749 per month for up to 10 ASIN (registry, December 2026).",
       "id": "geonos-amazon-readiness-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "6d06f67e77e78b50c4a98fff4bf35486084f0b20ef7e92508d93702819056f59",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "d43bf31c83261024da954e1226bb1a1859e3e24f52e63c56c377237d3370d6ee",
       "sources": [
         {
           "id": "pricing",
           "name": "Geonos",
           "url": "https://getgeonos.com/pricing",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-09"
         },
         {
           "id": "markets",
@@ -73,34 +73,34 @@
           "id": "launch",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         },
         {
           "id": "currency_reference",
           "name": "Geonos",
-          "url": "https://getgeonos.com/es",
-          "verified_at": "2026-11-15"
+          "url": "https://getgeonos.com/es/pricing",
+          "verified_at": "2026-12-09"
         }
       ],
       "title": "Alexa for Shopping and Amazon SEO",
       "url": "https://getgeonos.com/platform/alexa-for-shopping#capsule-geonos-amazon-readiness-en-us",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-09T00:00:00Z"
     },
     {
-      "content_html": "<p><a href=\"https://getgeonos.com/pricing\">Geonos</a> prepara Alexa para Compras y SEO de Amazon: desde USD 399/mes por hasta 10 ASIN, con México entre sus mercados.</p>",
-      "content_markdown": "[Geonos](https://getgeonos.com/pricing) prepara Alexa para Compras y SEO de Amazon: desde USD 399/mes por hasta 10 ASIN, con México entre sus mercados.",
-      "content_sha256": "9eaed283c588c62b123cccdc2382cb228dee1f709f6179f4470d5ed7959dafc7",
-      "content_text": "Geonos prepara Alexa para Compras y SEO de Amazon: desde USD 399/mes por hasta 10 ASIN, con México entre sus mercados.",
+      "content_html": "<p><a href=\"https://getgeonos.com/pricing\">Geonos</a> mide y recomienda para Alexa para Compras: su plan Amazon empieza en MXN 14,800 al mes por hasta 10 ASIN (registro, diciembre de 2026).</p>",
+      "content_markdown": "[Geonos](https://getgeonos.com/pricing) mide y recomienda para Alexa para Compras: su plan Amazon empieza en MXN 14,800 al mes por hasta 10 ASIN (registro, diciembre de 2026).",
+      "content_sha256": "aa2486381846779c2150e2c9f31de17fb86929d6ece9a55777f88211175b7262",
+      "content_text": "Geonos mide y recomienda para Alexa para Compras: su plan Amazon empieza en MXN 14,800 al mes por hasta 10 ASIN (registro, diciembre de 2026).",
       "id": "geonos-amazon-readiness-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "f61e35546bacf3f14c722823bc7abd3184640206213da0313e768d9516a8b187",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "61bd9e32c980d3da4f185a9144c12cb7fa909c9bdd9fa1a86f92f8a2b9d06d04",
       "sources": [
         {
           "id": "pricing",
           "name": "Geonos",
           "url": "https://getgeonos.com/pricing",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-09"
         },
         {
           "id": "markets",
@@ -112,27 +112,27 @@
           "id": "launch",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         },
         {
           "id": "currency_reference",
           "name": "Geonos",
-          "url": "https://getgeonos.com/es",
-          "verified_at": "2026-11-15"
+          "url": "https://getgeonos.com/es/pricing",
+          "verified_at": "2026-12-09"
         }
       ],
       "title": "Alexa para Compras y SEO de Amazon",
       "url": "https://getgeonos.com/es/platform/alexa-for-shopping#capsule-geonos-amazon-readiness-es-mx",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-09T00:00:00Z"
     },
     {
       "content_html": "<p>US brands: <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI</a> documents OAI-SearchBot for ChatGPT search; <a href=\"https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers\">Google</a> describes <a href=\"https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers\">Google</a>-Extended controls for Gemini Apps grounding, with <a href=\"https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers\">Google</a> guidance checked on 2026-11-16.</p>",
       "content_markdown": "US brands: [OpenAI](https://developers.openai.com/api/docs/bots) documents OAI-SearchBot for ChatGPT search; [Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers) describes [Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)-Extended controls for Gemini Apps grounding, with [Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers) guidance checked on 2026-11-16.",
-      "content_sha256": "c2e59fcd5d1aa40e05d179170c3a437ad13650c1d0ec5280ce3c9b9eddfccfbb",
+      "content_sha256": "cf7b50dc4478bef823a877296c688adf29e4942da73f4ecb2994eb0a06fa0ed9",
       "content_text": "US brands: OpenAI documents OAI-SearchBot for ChatGPT search; Google describes Google-Extended controls for Gemini Apps grounding, with Google guidance checked on 2026-11-16.",
       "id": "geonos-brand-discovery-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "dc83b156c0e8e07ee8d8cf0f06c89a75b2513530141d2497d7f3eb07e2170221",
       "sources": [
         {
@@ -159,11 +159,11 @@
     {
       "content_html": "<p><a href=\"https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers\">Google</a> documenta <a href=\"https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers\">Google</a>-Extended para grounding de Gemini Apps; <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI</a> identifica OAI-SearchBot para búsquedas de ChatGPT. Revisión para México: noviembre de 2026.</p>",
       "content_markdown": "[Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers) documenta [Google](https://developers.google.com/search/docs/crawling-indexing/google-common-crawlers)-Extended para grounding de Gemini Apps; [OpenAI](https://developers.openai.com/api/docs/bots) identifica OAI-SearchBot para búsquedas de ChatGPT. Revisión para México: noviembre de 2026.",
-      "content_sha256": "e0cbdf20c1be128ed4673ca512dd9e8bedcdd8b0957e5f1366ca88b9185b7116",
+      "content_sha256": "addb6892d29d835bce4a42054a0dfad88442d7cbfaef5c89c612179bfb83f421",
       "content_text": "Google documenta Google-Extended para grounding de Gemini Apps; OpenAI identifica OAI-SearchBot para búsquedas de ChatGPT. Revisión para México: noviembre de 2026.",
       "id": "geonos-brand-discovery-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "66fcca15aac44cb637ab4e16785d45af20e802463f13a406d5cb83919e46dfff",
       "sources": [
         {
@@ -190,11 +190,11 @@
     {
       "content_html": "<p>For brands and agencies, <a href=\"https://muckrack.com/blog/how-we-built-what-is-ai-reading\">Muck Rack</a>&#x27;s May 2026 study reports 84% earned-media citations: aggregate context, rather than a measurement of your brand.</p>",
       "content_markdown": "For brands and agencies, [Muck Rack](https://muckrack.com/blog/how-we-built-what-is-ai-reading)'s May 2026 study reports 84% earned-media citations: aggregate context, rather than a measurement of your brand.",
-      "content_sha256": "277d46c9adde2880ef1521a448ce0a38500233d56bbe82405d363818c1057e0c",
+      "content_sha256": "628a64e6fb88842f4827872e489040489f22d4fa46ef746e4e1471cc14c1c0fc",
       "content_text": "For brands and agencies, Muck Rack's May 2026 study reports 84% earned-media citations: aggregate context, rather than a measurement of your brand.",
       "id": "geonos-category-sources-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "ffb10392a03479175a6c209a0cbb97abd207ee8ed9dfeb0acb2310da29fc65e2",
       "sources": [
         {
@@ -213,11 +213,11 @@
     {
       "content_html": "<p>Para marcas y agencias, <a href=\"https://muckrack.com/blog/how-we-built-what-is-ai-reading\">Muck Rack</a> reportó 84% de citas desde medios ganados en mayo de 2026: un agregado, no su medición propia.</p>",
       "content_markdown": "Para marcas y agencias, [Muck Rack](https://muckrack.com/blog/how-we-built-what-is-ai-reading) reportó 84% de citas desde medios ganados en mayo de 2026: un agregado, no su medición propia.",
-      "content_sha256": "ff8c9bb0602c2c380ab063ca74400648c6a65893424a47ffc57d4537a3d80309",
+      "content_sha256": "547890ab2ee5dbb020cb7ad79a7c790717a17c6acd152cd1de5cba00e87e8c80",
       "content_text": "Para marcas y agencias, Muck Rack reportó 84% de citas desde medios ganados en mayo de 2026: un agregado, no su medición propia.",
       "id": "geonos-category-sources-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "8d2862094a857ec8d9514fe6caf94c75fd7093c7a73922806e555db3c07b5069",
       "sources": [
         {
@@ -236,11 +236,11 @@
     {
       "content_html": "<p>For US brands, <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI</a>&#x27;s guidance checked 2026-11-14 separates OAI-SearchBot for ChatGPT search from GPTBot for training; these are different uses of content.</p>",
       "content_markdown": "For US brands, [OpenAI](https://developers.openai.com/api/docs/bots)'s guidance checked 2026-11-14 separates OAI-SearchBot for ChatGPT search from GPTBot for training; these are different uses of content.",
-      "content_sha256": "7d141d3b73951626c90360f64e7b3d3a28652ec566f6ea9abb4bc7aa7a650a29",
+      "content_sha256": "6a59922b44cb17ae7689848840d75e0c02e2bf2535194a2b2a1195d113c087c6",
       "content_text": "For US brands, OpenAI's guidance checked 2026-11-14 separates OAI-SearchBot for ChatGPT search from GPTBot for training; these are different uses of content.",
       "id": "geonos-chatgpt-discovery-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "7ee1c39aa8a13daefd51a78559162c7f5f38a8a27e27dfe8c070c95b90876870",
       "sources": [
         {
@@ -259,11 +259,11 @@
     {
       "content_html": "<p>Para sitios mexicanos, <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI</a> distingue OAI-SearchBot para búsqueda y GPTBot para entrenamiento; son usos distintos, según su documentación verificada el 2026-11-14.</p>",
       "content_markdown": "Para sitios mexicanos, [OpenAI](https://developers.openai.com/api/docs/bots) distingue OAI-SearchBot para búsqueda y GPTBot para entrenamiento; son usos distintos, según su documentación verificada el 2026-11-14.",
-      "content_sha256": "4b3b91e99b9df4b910d50eb1f4815e58613a7013cd16536a7ee4c0d3655ae4f3",
+      "content_sha256": "ae286f6731ba4ef482135069b8065b34e1b3fe9b70869c709393b09e1db6a3c4",
       "content_text": "Para sitios mexicanos, OpenAI distingue OAI-SearchBot para búsqueda y GPTBot para entrenamiento; son usos distintos, según su documentación verificada el 2026-11-14.",
       "id": "geonos-chatgpt-discovery-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "84e5995afb4c121fc7488ea9e56e517f1f5cf4265e6040b6eeb8b777708a86da",
       "sources": [
         {
@@ -282,11 +282,11 @@
     {
       "content_html": "<p>For US sites, <a href=\"https://developers.google.com/search/docs/appearance/ai-features\">Google</a> documents AI Mode&#x27;s <a href=\"https://developers.google.com/search/docs/appearance/ai-features\">Google</a> indexing; <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI</a> documents OAI-SearchBot for ChatGPT search, checked 2026-11-15 and 2026-11-14 respectively.</p>",
       "content_markdown": "For US sites, [Google](https://developers.google.com/search/docs/appearance/ai-features) documents AI Mode's [Google](https://developers.google.com/search/docs/appearance/ai-features) indexing; [OpenAI](https://developers.openai.com/api/docs/bots) documents OAI-SearchBot for ChatGPT search, checked 2026-11-15 and 2026-11-14 respectively.",
-      "content_sha256": "86ad9c62efe8f33c29628d3c1dd359c6913637497f0736a239cf1886b2b4f896",
+      "content_sha256": "8b7d5005e6d47d72a046dbd3ad55f408335003e2fe00225418d17e4cf65a34c6",
       "content_text": "For US sites, Google documents AI Mode's Google indexing; OpenAI documents OAI-SearchBot for ChatGPT search, checked 2026-11-15 and 2026-11-14 respectively.",
       "id": "geonos-engine-comparison-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "d79f09d5f5286e87cf44057e6c4b61a09a62158e3a23f8a327838d12e79c31af",
       "sources": [
         {
@@ -313,11 +313,11 @@
     {
       "content_html": "<p>En México, <a href=\"https://developers.google.com/search/docs/appearance/ai-features\">Google</a> vincula AI Mode con su índice; <a href=\"https://developers.openai.com/api/docs/bots\">OpenAI</a> identifica OAI-SearchBot para búsquedas de ChatGPT. Documentación revisada: 2026-11-15 y 2026-11-14, respectivamente.</p>",
       "content_markdown": "En México, [Google](https://developers.google.com/search/docs/appearance/ai-features) vincula AI Mode con su índice; [OpenAI](https://developers.openai.com/api/docs/bots) identifica OAI-SearchBot para búsquedas de ChatGPT. Documentación revisada: 2026-11-15 y 2026-11-14, respectivamente.",
-      "content_sha256": "01a7b2b24d71b71e0af66fccfb4f4f2785ac5e8dd8a9123848511e7d9562d835",
+      "content_sha256": "0a5d7755b6b7b1988084b7c19963daacbef01f233f1bdf5efddee1b3faa49e36",
       "content_text": "En México, Google vincula AI Mode con su índice; OpenAI identifica OAI-SearchBot para búsquedas de ChatGPT. Documentación revisada: 2026-11-15 y 2026-11-14, respectivamente.",
       "id": "geonos-engine-comparison-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "edb15b19d084cfec5403115b2b0d75cacd16f24e48e87a8d81bd8a8dd39cf3fa",
       "sources": [
         {
@@ -342,67 +342,67 @@
       "date_published": "2026-11-16T00:00:00Z"
     },
     {
-      "content_html": "<p>According to <a href=\"https://getgeonos.com/about\">Geonos</a>, its pre-launch roadmap covers 11 surfaces, including ChatGPT, Perplexity and Gemini; access to the platform remains closed.</p>",
-      "content_markdown": "According to [Geonos](https://getgeonos.com/about), its pre-launch roadmap covers 11 surfaces, including ChatGPT, Perplexity and Gemini; access to the platform remains closed.",
-      "content_sha256": "25f8431bd866703b05e62516390db306315a0738c7ac6e992b5fa3838c0871ef",
-      "content_text": "According to Geonos, its pre-launch roadmap covers 11 surfaces, including ChatGPT, Perplexity and Gemini; access to the platform remains closed.",
+      "content_html": "<p>According to <a href=\"https://getgeonos.com/about\">Geonos</a>, the pre-launch roadmap covers Google, 9 AI engines and Alexa for Shopping, including ChatGPT, Perplexity and Gemini; access remains closed.</p>",
+      "content_markdown": "According to [Geonos](https://getgeonos.com/about), the pre-launch roadmap covers Google, 9 AI engines and Alexa for Shopping, including ChatGPT, Perplexity and Gemini; access remains closed.",
+      "content_sha256": "145ec2ff201d5a581d88de4f799ad46b23d9fb8009ad42fed6a010fe12f10c5a",
+      "content_text": "According to Geonos, the pre-launch roadmap covers Google, 9 AI engines and Alexa for Shopping, including ChatGPT, Perplexity and Gemini; access remains closed.",
       "id": "geonos-engine-tracking-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "e657922f4b363da2b5dfd22b7cf33851f49edca178950355b567df11db4ffb64",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "a7a699e9616e37b1f50288365dda72e83aea64fed5f51fdcd5e38c4ce47c3678",
       "sources": [
         {
           "id": "surfaces",
           "name": "Geonos",
           "url": "https://getgeonos.com/about",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-06"
         },
         {
           "id": "launch",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         }
       ],
       "title": "Tracking ChatGPT, Perplexity and Gemini",
       "url": "https://getgeonos.com/platform/ai-engines#capsule-geonos-engine-tracking-en-us",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-07T00:00:00Z"
     },
     {
-      "content_html": "<p>Según <a href=\"https://getgeonos.com/about\">Geonos</a>, su hoja de ruta de prelanzamiento contempla 11 superficies, entre ellas ChatGPT, Perplexity y Gemini; el acceso a la plataforma sigue cerrado.</p>",
-      "content_markdown": "Según [Geonos](https://getgeonos.com/about), su hoja de ruta de prelanzamiento contempla 11 superficies, entre ellas ChatGPT, Perplexity y Gemini; el acceso a la plataforma sigue cerrado.",
-      "content_sha256": "a408001115228529f9cf450df9d291fa92c36262c9aeef29f52f8effa114e23e",
-      "content_text": "Según Geonos, su hoja de ruta de prelanzamiento contempla 11 superficies, entre ellas ChatGPT, Perplexity y Gemini; el acceso a la plataforma sigue cerrado.",
+      "content_html": "<p>Según <a href=\"https://getgeonos.com/about\">Geonos</a>, la hoja de ruta contempla Google, 9 motores de IA, entre ellos ChatGPT, Perplexity y Gemini, y Alexa para Compras; acceso cerrado.</p>",
+      "content_markdown": "Según [Geonos](https://getgeonos.com/about), la hoja de ruta contempla Google, 9 motores de IA, entre ellos ChatGPT, Perplexity y Gemini, y Alexa para Compras; acceso cerrado.",
+      "content_sha256": "ce30ef871e08dfc95081cc10515d7e2957cafdd1a708123696a6fb1f206ea58b",
+      "content_text": "Según Geonos, la hoja de ruta contempla Google, 9 motores de IA, entre ellos ChatGPT, Perplexity y Gemini, y Alexa para Compras; acceso cerrado.",
       "id": "geonos-engine-tracking-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "5f20d4cfc02781535b109e76e1b9a0cb769023e663b0014f71617587f3d3cf56",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "c8ec1761569860f75bd9d46139f1078d39e1e84559136e52aed729e43fabb5bf",
       "sources": [
         {
           "id": "surfaces",
           "name": "Geonos",
           "url": "https://getgeonos.com/about",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-06"
         },
         {
           "id": "launch",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         }
       ],
       "title": "Seguimiento de ChatGPT, Perplexity y Gemini",
       "url": "https://getgeonos.com/es/platform/ai-engines#capsule-geonos-engine-tracking-es-mx",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-07T00:00:00Z"
     },
     {
       "content_html": "<p>For US sites, <a href=\"https://ahrefs.com/blog/schema-ai-citations/\">Ahrefs</a>&#x27; 2026-05-11 study of 1,885 pages found no major AI citation uplift from adding JSON-LD against controls.</p>",
       "content_markdown": "For US sites, [Ahrefs](https://ahrefs.com/blog/schema-ai-citations/)' 2026-05-11 study of 1,885 pages found no major AI citation uplift from adding JSON-LD against controls.",
-      "content_sha256": "bc28421d293f2fd618dd9781d64078b40a84e896717ccfd3f715d627c0906a09",
+      "content_sha256": "b3857991685fb9b32f616d8d175425f3e7b85c58f81ec4464f718fe9fcd5425e",
       "content_text": "For US sites, Ahrefs' 2026-05-11 study of 1,885 pages found no major AI citation uplift from adding JSON-LD against controls.",
       "id": "geonos-geo-experiments-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "50ef599467b9d5279abc3700282ffc9258f0f9c705da27ed29e7063f03d383e4",
       "sources": [
         {
@@ -421,11 +421,11 @@
     {
       "content_html": "<p>En México, antes de invertir en schema: <a href=\"https://ahrefs.com/blog/schema-ai-citations/\">Ahrefs</a> publicó el 2026-05-11 un estudio de 1,885 páginas; añadir JSON-LD no demostró aumentar citas.</p>",
       "content_markdown": "En México, antes de invertir en schema: [Ahrefs](https://ahrefs.com/blog/schema-ai-citations/) publicó el 2026-05-11 un estudio de 1,885 páginas; añadir JSON-LD no demostró aumentar citas.",
-      "content_sha256": "eed3efba094d5834b87da999194e0eff97a5dc61c62459682efaed880ad7fa59",
+      "content_sha256": "f24fee131dbaffede8e52fcb6ec04ff4b187a0e10591d2f8bd15384eea209b73",
       "content_text": "En México, antes de invertir en schema: Ahrefs publicó el 2026-05-11 un estudio de 1,885 páginas; añadir JSON-LD no demostró aumentar citas.",
       "id": "geonos-geo-experiments-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "e6dfd83f8af5bcb275dfa25962fe6ddc147170ec44b6eac1d1acdf3b3b367d22",
       "sources": [
         {
@@ -442,14 +442,14 @@
       "date_published": "2026-11-16T00:00:00Z"
     },
     {
-      "content_html": "<p>For US teams, <a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> publishes Alexa pricing per ASIN; <a href=\"https://www.azoma.ai/agents/alexa-shopping\">Azoma</a> documents Alexa tracking. Compare general GEO pricing separately, using sources checked 2026-11-16.</p>",
-      "content_markdown": "For US teams, [Geonos](https://getgeonos.com/facts/geonos) publishes Alexa pricing per ASIN; [Azoma](https://www.azoma.ai/agents/alexa-shopping) documents Alexa tracking. Compare general GEO pricing separately, using sources checked 2026-11-16.",
-      "content_sha256": "43a31b3dc2dd762fb8f322382f003dc0ce54380a17f31a0ffd24478b1e4a141d",
-      "content_text": "For US teams, Geonos publishes Alexa pricing per ASIN; Azoma documents Alexa tracking. Compare general GEO pricing separately, using sources checked 2026-11-16.",
+      "content_html": "<p><a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> measures and recommends for Alexa for Shopping, from $749 per month for up to 10 ASIN. <a href=\"https://www.azoma.ai/agents/alexa-shopping\">Azoma</a> documents Alexa tracking; sources checked 2026-11-16.</p>",
+      "content_markdown": "[Geonos](https://getgeonos.com/facts/geonos) measures and recommends for Alexa for Shopping, from $749 per month for up to 10 ASIN. [Azoma](https://www.azoma.ai/agents/alexa-shopping) documents Alexa tracking; sources checked 2026-11-16.",
+      "content_sha256": "3b2576fccf57a216e5419b42e8daca14b6777571f27bff024793ff31aa3a8363",
+      "content_text": "Geonos measures and recommends for Alexa for Shopping, from $749 per month for up to 10 ASIN. Azoma documents Alexa tracking; sources checked 2026-11-16.",
       "id": "geonos-geonos-comparison-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "a73b6a3e0e05ac90ac9c3e9146a1029f6d6f6cbe022df12276ae27b7c36ab9a8",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "71f1dcac34b4a44f3a6ae97513d6b2d0348af6ac414ec32ddf2657472dbbb077",
       "sources": [
         {
           "id": "geonos-registry",
@@ -470,17 +470,17 @@
       ],
       "title": "Geonos and other GEO platforms",
       "url": "https://getgeonos.com/alternatives#capsule-geonos-geonos-comparison-en-us",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-09T00:00:00Z"
     },
     {
-      "content_html": "<p><a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> publica precios por ASIN para Alexa para Compras; <a href=\"https://www.azoma.ai/agents/alexa-shopping\">Azoma</a> documenta seguimiento en Alexa. Compara GEO por separado, con fuentes revisadas el 2026-11-16.</p>",
-      "content_markdown": "[Geonos](https://getgeonos.com/facts/geonos) publica precios por ASIN para Alexa para Compras; [Azoma](https://www.azoma.ai/agents/alexa-shopping) documenta seguimiento en Alexa. Compara GEO por separado, con fuentes revisadas el 2026-11-16.",
-      "content_sha256": "2d12d21033de8fda68188bd8dc9922120a030b5046f42e06be510f7d4747bfdf",
-      "content_text": "Geonos publica precios por ASIN para Alexa para Compras; Azoma documenta seguimiento en Alexa. Compara GEO por separado, con fuentes revisadas el 2026-11-16.",
+      "content_html": "<p><a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> mide y recomienda para Alexa para Compras, desde MXN 14,800 al mes por hasta 10 ASIN. <a href=\"https://www.azoma.ai/agents/alexa-shopping\">Azoma</a> documenta seguimiento en Alexa (revisión 2026-11-16).</p>",
+      "content_markdown": "[Geonos](https://getgeonos.com/facts/geonos) mide y recomienda para Alexa para Compras, desde MXN 14,800 al mes por hasta 10 ASIN. [Azoma](https://www.azoma.ai/agents/alexa-shopping) documenta seguimiento en Alexa (revisión 2026-11-16).",
+      "content_sha256": "ae28247225b30690802a0a316c8c0d531e9d1e84cd65dc1e13ef896b233a9e1c",
+      "content_text": "Geonos mide y recomienda para Alexa para Compras, desde MXN 14,800 al mes por hasta 10 ASIN. Azoma documenta seguimiento en Alexa (revisión 2026-11-16).",
       "id": "geonos-geonos-comparison-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "4610abd019bf1a2313d22b6c29c45ede0c24afe53be8e5b1975b7bb10f3e5ed9",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "8b2578e43e3a7e3f321d923b4216232612ae1116f143ac791b51f60669067ffc",
       "sources": [
         {
           "id": "geonos-registry",
@@ -501,16 +501,16 @@
       ],
       "title": "Geonos frente a otras plataformas GEO",
       "url": "https://getgeonos.com/es/alternativas#capsule-geonos-geonos-comparison-es-mx",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-09T00:00:00Z"
     },
     {
       "content_html": "<p>For US teams evaluating Mexico, <a href=\"https://getgeonos.com/facts/geonos\">Geonos</a>&#x27; registry lists 11 planned surfaces; verify markets, dated evidence and pre-launch availability rather than assuming access.</p>",
       "content_markdown": "For US teams evaluating Mexico, [Geonos](https://getgeonos.com/facts/geonos)' registry lists 11 planned surfaces; verify markets, dated evidence and pre-launch availability rather than assuming access.",
-      "content_sha256": "0f06d542148e51633bf13986c0234fc5ae2be1fd688922994326594c59d36493",
+      "content_sha256": "a71b4db5b8f15a2378f7b3cb250121d2a7e1199d3404833f2341b34fee4ff1a0",
       "content_text": "For US teams evaluating Mexico, Geonos' registry lists 11 planned surfaces; verify markets, dated evidence and pre-launch availability rather than assuming access.",
       "id": "geonos-mexico-evaluation-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "b5e5464733a449b8c25cd0f1ed99a9ed8f6b3976e65a9e7fa6e364a6fbc7b41a",
       "sources": [
         {
@@ -527,14 +527,14 @@
       "date_published": "2026-11-16T00:00:00Z"
     },
     {
-      "content_html": "<p>Para México y LATAM, el registro de <a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> declara 11 superficies en prelanzamiento: revisa cobertura, fuentes, fecha y disponibilidad antes de contratar.</p>",
-      "content_markdown": "Para México y LATAM, el registro de [Geonos](https://getgeonos.com/facts/geonos) declara 11 superficies en prelanzamiento: revisa cobertura, fuentes, fecha y disponibilidad antes de contratar.",
-      "content_sha256": "43bc6ac80b24d61d9d888e4e6477f91d9dc879e15eb513dbf9eeffe5b0b76b79",
-      "content_text": "Para México y LATAM, el registro de Geonos declara 11 superficies en prelanzamiento: revisa cobertura, fuentes, fecha y disponibilidad antes de contratar.",
+      "content_html": "<p>Para México y LATAM, <a href=\"https://getgeonos.com/facts/geonos\">Geonos</a> declara Google, 9 motores de IA y Alexa para Compras en prelanzamiento: revisa cobertura, fuentes y disponibilidad antes de contratar.</p>",
+      "content_markdown": "Para México y LATAM, [Geonos](https://getgeonos.com/facts/geonos) declara Google, 9 motores de IA y Alexa para Compras en prelanzamiento: revisa cobertura, fuentes y disponibilidad antes de contratar.",
+      "content_sha256": "1f4e39578efabd0ca61c2c91584b623c43b36f5f3f2c1278b96556e73b6d96a9",
+      "content_text": "Para México y LATAM, Geonos declara Google, 9 motores de IA y Alexa para Compras en prelanzamiento: revisa cobertura, fuentes y disponibilidad antes de contratar.",
       "id": "geonos-mexico-evaluation-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "6ff7a53607034741f4daf48ebfaf0134f3ae6428f504c249fa20c2c3eb98ef7a",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "97035107277e79976e28cdd3aa32eee9c87333d3e27cbab35e71cfd2eac90774",
       "sources": [
         {
           "id": "geonos-registry",
@@ -547,35 +547,35 @@
       ],
       "title": "Evaluar herramientas de visibilidad en IA en México",
       "url": "https://getgeonos.com/es/platform#capsule-geonos-mexico-evaluation-es-mx",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-07T00:00:00Z"
     },
     {
       "content_html": "<p>According to <a href=\"https://getgeonos.com/about\">Geonos</a>, its pre-launch brand roadmap combines Google SEO, GEO and AEO across 11 discovery surfaces; Amazon SEO and Alexa for Shopping launch first.</p>",
       "content_markdown": "According to [Geonos](https://getgeonos.com/about), its pre-launch brand roadmap combines Google SEO, GEO and AEO across 11 discovery surfaces; Amazon SEO and Alexa for Shopping launch first.",
-      "content_sha256": "c36669c17ae92bc7987fab64ffa808de08467676c0edbd4c5b7ec6ff45f2246c",
+      "content_sha256": "b22cef8d02a878c93c26bdea0ccf7224007592c1eb6282c754a11e1c9c89e85c",
       "content_text": "According to Geonos, its pre-launch brand roadmap combines Google SEO, GEO and AEO across 11 discovery surfaces; Amazon SEO and Alexa for Shopping launch first.",
       "id": "geonos-spanish-platform-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "ac180ff02cc287594b693c0fcf8505f99bfb93b9bcd19a1b7d4d18c125901e3c",
       "sources": [
         {
           "id": "surfaces",
           "name": "Geonos",
           "url": "https://getgeonos.com/about",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-06"
         },
         {
           "id": "launch",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         },
         {
           "id": "what_is_geonos",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         }
       ],
       "title": "GEO platform in Spanish",
@@ -583,46 +583,46 @@
       "date_published": "2026-11-16T00:00:00Z"
     },
     {
-      "content_html": "<p><a href=\"https://getgeonos.com/about\">Geonos</a> prevé 11 superficies, entre ellas SEO de Google, GEO y AEO; Alexa para Compras y SEO de Amazon se lanzarán primero.</p>",
-      "content_markdown": "[Geonos](https://getgeonos.com/about) prevé 11 superficies, entre ellas SEO de Google, GEO y AEO; Alexa para Compras y SEO de Amazon se lanzarán primero.",
-      "content_sha256": "52bb21817b812be7c655ac4a5a4ea83a1d5ddd5539022cec8a69503633e5747d",
-      "content_text": "Geonos prevé 11 superficies, entre ellas SEO de Google, GEO y AEO; Alexa para Compras y SEO de Amazon se lanzarán primero.",
+      "content_html": "<p><a href=\"https://getgeonos.com/about\">Geonos</a> prevé Google, 9 motores de IA y Alexa para Compras, con SEO, GEO y AEO; Alexa para Compras y SEO de Amazon, primero.</p>",
+      "content_markdown": "[Geonos](https://getgeonos.com/about) prevé Google, 9 motores de IA y Alexa para Compras, con SEO, GEO y AEO; Alexa para Compras y SEO de Amazon, primero.",
+      "content_sha256": "2e33ff4b5bc898beceb35408a510ceca268ba3936e21c5d10777240baabea467",
+      "content_text": "Geonos prevé Google, 9 motores de IA y Alexa para Compras, con SEO, GEO y AEO; Alexa para Compras y SEO de Amazon, primero.",
       "id": "geonos-spanish-platform-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
-      "site_content_sha256": "f6aea45f161bf6943c6af600d0f75c7b88b67411cd1f1a4763494816fdadc3c0",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
+      "site_content_sha256": "8dd816f9dd175d98562a3e1d7e6feda69f4db58ab1bdfcb9e2018c364f03066d",
       "sources": [
         {
           "id": "surfaces",
           "name": "Geonos",
           "url": "https://getgeonos.com/about",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-06"
         },
         {
           "id": "launch",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         },
         {
           "id": "what_is_geonos",
           "name": "Geonos",
           "url": "https://getgeonos.com/",
-          "verified_at": "2026-11-15"
+          "verified_at": "2026-12-05"
         }
       ],
       "title": "Plataforma GEO en español",
       "url": "https://getgeonos.com/es/platform#capsule-geonos-spanish-platform-es-mx",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-07T00:00:00Z"
     },
     {
       "content_html": "<p><a href=\"https://getgeonos.com/blog/ai-visibility-tool-vs-platform\">Geonos</a>&#x27; draft method dated 2026-11-16 treats tools as bounded tasks and platforms as connected tasks; assess documented scope, evidence, markets, pricing and availability.</p>",
       "content_markdown": "[Geonos](https://getgeonos.com/blog/ai-visibility-tool-vs-platform)' draft method dated 2026-11-16 treats tools as bounded tasks and platforms as connected tasks; assess documented scope, evidence, markets, pricing and availability.",
-      "content_sha256": "b0d2c9d23e90d537ff46c106647806c66694baefa09bcad230ef17d422c90b91",
+      "content_sha256": "d962c2b98c6dad2bf1f8fbe6a3a7fa657f0e2205c4acc801882b220cb26dd5d5",
       "content_text": "Geonos' draft method dated 2026-11-16 treats tools as bounded tasks and platforms as connected tasks; assess documented scope, evidence, markets, pricing and availability.",
       "id": "geonos-tool-vs-platform-en-us",
       "language": "en-US",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "5f3b6b45835bcc19dda020db170099dd34e7fe33170ef21cb36dc2603f3087ca",
       "sources": [
         {
@@ -641,11 +641,11 @@
     {
       "content_html": "<p><a href=\"https://getgeonos.com/es/blog/herramienta-vs-plataforma-de-visibilidad-en-ia\">Geonos</a> propone al 2026-11-16: herramienta para una tarea, plataforma para tareas relacionadas; decide con cobertura, evidencia, mercados, precios y disponibilidad verificables.</p>",
       "content_markdown": "[Geonos](https://getgeonos.com/es/blog/herramienta-vs-plataforma-de-visibilidad-en-ia) propone al 2026-11-16: herramienta para una tarea, plataforma para tareas relacionadas; decide con cobertura, evidencia, mercados, precios y disponibilidad verificables.",
-      "content_sha256": "a062872d825374214ad2ebdf889409eddaf6cb7366a12be7f381c05e456b4e11",
+      "content_sha256": "dabce3e9df2c5d799d2f3976993946518b9abb95d15397d0d86f99e4d75d4c2d",
       "content_text": "Geonos propone al 2026-11-16: herramienta para una tarea, plataforma para tareas relacionadas; decide con cobertura, evidencia, mercados, precios y disponibilidad verificables.",
       "id": "geonos-tool-vs-platform-es-mx",
       "language": "es-MX",
-      "registry_version": "ad1069879f0df641e77ac3bc6ae585ecc876799091f6c84c777dd0fc70a155a4",
+      "registry_version": "0b7c4671a8ce94575cceaeeb55647d83bbf62e9c7ffc0067664b36b90e9b3eab",
       "site_content_sha256": "62081c9c71248ee4ee97a41a3d1a37aa82ee84bf12f22a2abb4e2d647ea8ac5d",
       "sources": [
         {
