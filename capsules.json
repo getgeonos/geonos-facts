@@ -550,14 +550,14 @@
       "date_published": "2026-12-07T00:00:00Z"
     },
     {
-      "content_html": "<p>According to <a href=\"https://getgeonos.com/about\">Geonos</a>, its pre-launch brand roadmap combines Google SEO, GEO and AEO across 11 discovery surfaces; Amazon SEO and Alexa for Shopping launch first.</p>",
-      "content_markdown": "According to [Geonos](https://getgeonos.com/about), its pre-launch brand roadmap combines Google SEO, GEO and AEO across 11 discovery surfaces; Amazon SEO and Alexa for Shopping launch first.",
-      "content_sha256": "d1c59244410c812e6943d1edad689c8918235dc660bce6b82491ff02f710abc7",
-      "content_text": "According to Geonos, its pre-launch brand roadmap combines Google SEO, GEO and AEO across 11 discovery surfaces; Amazon SEO and Alexa for Shopping launch first.",
+      "content_html": "<p>According to <a href=\"https://getgeonos.com/about\">Geonos</a>, its pre-launch roadmap combines SEO, GEO and AEO across Google, 9 AI engines and Alexa for Shopping, launching first with Amazon SEO.</p>",
+      "content_markdown": "According to [Geonos](https://getgeonos.com/about), its pre-launch roadmap combines SEO, GEO and AEO across Google, 9 AI engines and Alexa for Shopping, launching first with Amazon SEO.",
+      "content_sha256": "800c43165515e3871508d1e7a0a48e133c4c93d22a013a4b41da6879bdea25e9",
+      "content_text": "According to Geonos, its pre-launch roadmap combines SEO, GEO and AEO across Google, 9 AI engines and Alexa for Shopping, launching first with Amazon SEO.",
       "id": "geonos-spanish-platform-en-us",
       "language": "en-US",
       "registry_version": "9df54ea08b018b10e7ff221801ab758aec9155b2eac5362178b1f19697d14b05",
-      "site_content_sha256": "ac180ff02cc287594b693c0fcf8505f99bfb93b9bcd19a1b7d4d18c125901e3c",
+      "site_content_sha256": "dda656881c31faa1e7aefefb7c357efef22a61c45de27d77c40b7e39d54a2a7b",
       "sources": [
         {
           "id": "surfaces",
@@ -580,7 +580,7 @@
       ],
       "title": "GEO platform in Spanish",
       "url": "https://getgeonos.com/platform#capsule-geonos-spanish-platform-en-us",
-      "date_published": "2026-11-16T00:00:00Z"
+      "date_published": "2026-12-18T00:00:00Z"
     },
     {
       "content_html": "<p><a href=\"https://getgeonos.com/about\">Geonos</a> prevé Google, 9 motores de IA y Alexa para Compras, con SEO, GEO y AEO; Alexa para Compras y SEO de Amazon, primero.</p>",
